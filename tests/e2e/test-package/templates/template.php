@@ -13,4 +13,4 @@ $errorMessage = 'Error!' ?>
     <?= $errorMessage; ?>
 <?php endif;
 
-call_user_func('strtolower', 'foo');
+call_user_func('flush');
